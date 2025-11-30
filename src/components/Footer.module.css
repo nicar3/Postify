@@ -1,0 +1,18 @@
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.footerMain {
+    background-color: #2a2430;
+    max-width: 1200px;
+    min-width: 300px;
+    height: 40px;
+    margin: 0 auto;
+    border-radius: 15px 15px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f4ebff;
+}

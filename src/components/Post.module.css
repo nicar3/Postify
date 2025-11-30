@@ -1,0 +1,32 @@
+.post {
+    width: 400px;
+    height: 400px;
+    background-color: #2a2430;
+    color: #f4ebff;
+    border-radius: 10px;
+    margin: 1rem;
+}
+
+.postHeader {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #f4ebff;
+    position: relative;
+}
+
+.postHeader p:first-child {
+    font-size: 1.2em;
+}
+
+.postHeader p:last-child {
+    font-size: 0.8em;
+    position: absolute;
+    right: 10px;
+    bottom: 1px;
+}
+
+.postBody {
+    padding: 1rem;
+}

@@ -1,0 +1,50 @@
+.form {
+    max-width: 600px;
+    min-width: 300px;
+    min-height: 400px;
+    padding: 2rem;
+    background-color: #2a2430;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    border-radius: 10px;
+    color: #f4ebff;
+}
+
+.title {
+    color: #f4ebff;
+}
+
+.inputs {
+    display: flex;
+    gap: 0.5rem;
+    flex-direction: column;
+    align-items: center;
+}
+
+.inputs label {
+    font-size: 1.3rem;
+}
+
+.inputs input,
+.inputs textarea {
+    width: 100%;
+    min-width: 400px;
+    font-size: 1.3rem;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 7px;
+    background-color: #1d1a23;
+    color: #e5d5f7;
+    resize: none;
+}
+
+.actions {
+    display: flex;
+    gap: 2rem;
+}
+
+.actions button:first-child:hover {
+    color: #f65454;
+}
